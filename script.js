@@ -19,3 +19,11 @@ for (const media of document.querySelectorAll('.project-media')) {
   media.addEventListener('mouseleave', pause);
   media.addEventListener('blur', pause);
 }
+document.querySelectorAll('a[href]').forEach(link => {
+    const href = link.getAttribute('href');
+
+    if (!href.startsWith('#') && !href.startsWith('mailto:')) {
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+    }
+});

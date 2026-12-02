@@ -29,3 +29,8 @@ document.querySelectorAll('a[href]').forEach(link => {
         link.rel = 'noopener noreferrer';
     }
 });
+document.getElementById('cv-link')?.addEventListener('click', () => {
+    if (typeof gtag === 'function') {
+        gtag('event', 'cv_click');
+    }
+});

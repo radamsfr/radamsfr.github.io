@@ -22,7 +22,9 @@ for (const media of document.querySelectorAll('.project-media')) {
 document.querySelectorAll('a[href]').forEach(link => {
     const href = link.getAttribute('href');
 
-    if (!href.startsWith('#') && !href.startsWith('mailto:')) {
+    if (!href.startsWith('#') && 
+        !href.startsWith('mailto:') &&
+        href !== '/') {
         link.target = '_blank';
         link.rel = 'noopener noreferrer';
     }

@@ -50,6 +50,12 @@ p { margin: 0 0 16px; color: var(--muted); }
 .project-media img { display: block; width: 100%; border-radius: 4px; }
 .project-media video, .project-media .alternate { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; border-radius: 4px; transition: opacity .15s; }
 .project-media:hover video, .project-media:focus video, .project-media:hover .alternate, .project-media:focus .alternate { opacity: 1; }
+.project-placeholder {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--line);
+  border-radius: 4px;
+}
 .site-footer { border-top: 1px solid var(--line); padding-block: 24px 36px; font-size: 13px; color: var(--muted); }
 @media (max-width: 640px) {
   .container { width: calc(100% - 40px); }

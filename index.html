@@ -39,6 +39,8 @@
     </nav>
   </header>
   <main class="container">
+
+
     <section class="intro" id="about" aria-labelledby="name">
       <div class="intro-copy">
         <h1 id="name">Ryu Adams</h1>
@@ -64,66 +66,116 @@
       <a class="portrait" href="images/ryu-drone-spotlight-square.jpg"><img src="images/ryu-drone-spotlight-square.jpg"
           alt="Ryu Adams with a drone" width="240" height="240"></a>
     </section>
+
+
     <section class="section" id="research">
       <h2>Research</h2>
       <p>
         I am broadly interested in intelligent robotic perception, navigation, and control, with a focus on safety
         guarantees under real-world perception and model uncertainty.
       </p>
-    </section>
-    <section class="section" id="projects">
-      <h2>Projects</h2>
+
+      <article class="project">
+        <div class="project-media">
+          <div class="project-placeholder"></div>
+        </div>
+        <div>
+          <h3>Adaptive Safety in Unknown Disturbance Landscapes</h3>
+          <p>UC Berkeley | Hybrid Systems Laboratory | 2026</p>
+          <p>
+            Developing adaptive safety certificates for robotic
+            exploration in environments with unknown disturbances,
+            leveraging information acquired during exploration to
+            improve safety and efficiency.
+          </p>
+          <p>
+            <i>CoRL 2026 — Science of Physical AI Safety Workshop</i>
+          </p>
+        </div>
+      </article>
+
       <article class="project">
         <div class="project-media" tabindex="0"><img src="images/TrajNODE_image.png"
             alt="TrajectoryNODE: Time-Optimal Trajectory Generation With State Constraints for Agile Robots"
             loading="lazy"><video muted loop playsinline preload="none" src="images/TrajNODE_demo.mp4"
             aria-hidden="true"></video></div>
         <div>
-          <h3><a href="https://github.com/radamsfr/torchdiffeq">
-              <span class="papertitle">TrajectoryNODE: Time-Optimal Trajectory Generation With State Constraints for
-                Agile Robots</span>
-            </a></h3>
+          <h3>TrajectoryNODE: Learning Time-Optimal Control</h3>
+          <p>UCLA | VECTR Laboratory | 2025</p>
           <p>
-            Designing a NeuralODE feedback system for generating time-optimal trajectories with state constraints.
+            Developing Neural Ordinary Differential Equations
+            for real-time, time-optimal trajectory generation
+            in agile robotic systems.
+          </p>
+          <p>
+            <i>Presented at the 2026 Koret UC LEADS Research Symposium</i>
           </p>
         </div>
       </article>
+
+    </section>
+
+
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <div class="project-media">
+          <div class="project-placeholder"></div>
+        </div>
+        <div>
+          <h3><a href="https://sites.google.com/g.ucla.edu/team10-mae163c-final/home">ChefBot: 3 DoF Stewart Platform</a></h3>
+          <p>UCLA | MAE 163C Capstone Project | 2026</p>
+          <p>
+            Design and implementation of a rotationally actuated 3 DoF
+            Stewart platform for balancing a ping-pong ball using
+            vision-based feedback control.
+          </p>
+        </div>
+      </article>
+
       <article class="project">
         <div class="project-media" tabindex="0"><img src="images/JPS_image.png"
-            alt="3D Jump Point Search Integration intoSTITCHER" loading="lazy"><video muted loop playsinline
+            alt="3D Jump Point Search Integration into STITCHER" loading="lazy"><video muted loop playsinline
             preload="none" src="images/JPS_demo.mp4" aria-hidden="true"></video></div>
         <div>
-          <h3><span class="papertitle">3D Jump Point Search Integration into <a
-                href="https://github.com/vectr-ucla/stitcher">STITCHER</a></span></h3>
+          <h3><span class="papertitle">3D Jump Point Search for geometric waypoint generation</span></h3>
+          <p>UCLA | VECTR Laboratory | 2024</p>
           <p>
-            Implementation of <a href="https://github.com/KumarRobotics/jps3d">3D Jump Point Search</a> into STITCHER
-            framework for waypoint generation.
+            Implementation of <a href="https://zerowidth.com/2013/a-visual-explanation-of-jump-point-search/">3D Jump Point Search</a> into 
+            <a href="https://www.alphaxiv.org/abs/2510.14893">STITCHER</a> framework for geometric waypoint generation.
           </p>
         </div>
       </article>
+
       <article class="project">
         <div class="project-media" tabindex="0"><img src="images/dockingstationsonar55.png"
             alt="Underwater 3D Reconstruction using Opti-Acoustic Neural Radiance Fields (AONeuS)" loading="lazy"><img
             class="alternate" src="images/dockingstation74.png" alt="Camera view of docking station" loading="lazy">
         </div>
         <div>
-          <h3><a href="https://github.com/kzhang2/aoneus">
-              <span class="papertitle">Underwater 3D Reconstruction using Opti-Acoustic Neural Radiance Fields
-                (AONeuS)</span>
-            </a></h3>
+          <h3>
+            <span class="papertitle">Underwater 3D Reconstruction using Opti-Acoustic NeRF</span>
+          </h3>
+          <p>Oregon State University | RDML Laboratory | 2024</p>
           <p>
-            Summer project at Oregon State University, implementing AONeuS for underwater 3D reconstruction of docking
-            station.
+            Implementing <a href="https://aoneus.github.io/">AONeuS</a> for camera + sonar 3D reconstruction 
+            of underwater docking station.
           </p>
         </div>
       </article>
+
     </section>
+
+
     <section class="section" id="hobbies">
       <h2>Hobbies</h2>
       <p>
         In my free time, I enjoy running, rock climbing, cafe-hopping, and reading.
       </p>
     </section>
+
+
   </main>
   <footer class="container site-footer">Ryu Adams · <a href="mailto:radams4r@ucla.edu">Contact</a></footer>
 </body>

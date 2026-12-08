@@ -66,3 +66,23 @@ p { margin: 0 0 16px; color: var(--muted); }
   .project { grid-template-columns: 112px minmax(0, 1fr); gap: 16px; align-items: start; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+.research-philosophy {
+  max-width: 620px;
+  margin: 28px auto 36px;
+  text-align: center;
+}
+
+.research-philosophy img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.research-philosophy figcaption {
+  margin-top: 12px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+}

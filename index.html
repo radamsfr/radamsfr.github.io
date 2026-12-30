@@ -255,10 +255,25 @@
 
     <section class="section" id="hobbies">
       <h2>Hobbies</h2>
-      <p>
-        In my free time, I enjoy long-distance running, rock climbing, and 
-        traveling for food.
-      </p>
+        <p>
+            In my free time, I enjoy
+            <span class="hobby">
+                <button class="hobby-trigger"
+                        aria-expanded="false"
+                        aria-controls="running-gallery">
+                    long-distance running
+                </button>
+                <span class="hobby-gallery" id="running-gallery">
+                    <span class="hobby-grid">
+                        <img src="images/run1.jpg" alt="Running photo 1">
+                        <img src="images/run2.jpg" alt="Running photo 2">
+                        <img src="images/run3.jpg" alt="Running photo 3">
+                        <img src="images/run4.jpg" alt="Running photo 4">
+                    </span>
+                    <span class="hobby-caption">PB: 2:52</span>
+                </span>
+            </span>, rock climbing, and traveling for food.
+        </p>
     </section>
 
 

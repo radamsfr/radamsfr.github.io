@@ -34,3 +34,35 @@ document.getElementById('cv-link')?.addEventListener('click', () => {
         gtag('event', 'cv_click');
     }
 });
+
+document.querySelectorAll(".hobby").forEach(hobby => {
+    const trigger = hobby.querySelector(".hobby-trigger");
+    const canHover = window.matchMedia("(hover: hover)");
+
+    function setOpen(open) {
+        hobby.classList.toggle("open", open);
+        trigger.setAttribute("aria-expanded", String(open));
+    }
+
+    hobby.addEventListener("mouseenter", () => {
+        if (canHover.matches) setOpen(true);
+    });
+
+    hobby.addEventListener("mouseleave", () => {
+        if (canHover.matches) setOpen(false);
+    });
+
+    trigger.addEventListener("click", () => {
+        setOpen(canHover.matches && hobby.matches(":hover")
+            ? true
+            : !hobby.classList.contains("open"));
+    });
+
+    hobby.addEventListener("keydown", event => {
+        if (event.key === "Escape") setOpen(false);
+    });
+
+    document.addEventListener("click", event => {
+        if (!hobby.contains(event.target)) setOpen(false);
+    });
+});

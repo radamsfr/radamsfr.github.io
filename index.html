@@ -58,7 +58,7 @@
       <div class="intro-copy">
         <h1 id="name">Ryu Adams</h1>
         <p class="bio">
-          I am a fourth-year Computer Science B.S. student at <a href="https://samueli.ucla.edu/">UCLA</a>.
+          I am a fourth-year Computer Science student at <a href="https://samueli.ucla.edu/">UCLA</a>.
           Currently, I work with Professor Brett Lopez at the 
           <a href="https://vectr-ucla.github.io/">Verifiable and Control-Theoretic Robotics Laboratory</a> (VECTR) 
           on generating time-optimal trajectories for agile robots using NeuralODEs.
@@ -66,11 +66,12 @@
           <a href="https://hybrid.eecs.berkeley.edu/">Hybrid Systems Laboratory</a> (HSL) on adaptive safety in unknown
           disturbance landscapes, and with Professor Geoff Hollinger at the 
           <a href="https://research.engr.oregonstate.edu/rdml/home">Robotic Decision Making Laboratory</a> (RDML) on 3D
-          reconstruction using camera-sonar sensor fusion for underwater robot localization and mapping.
+          reconstruction using camera-sonar sensor fusion for underwater robot navigation.
           I am also a <a href="https://ucleads.ucop.edu/">UC LEADS Scholar</a>.
         </p>
         <p class="bio">
-          I am currently seeking <b>Ph.D. opportunities in robotics and controls</b>, with a focus on safety-critical control for learning-based systems.
+          I am currently seeking <b>Ph.D. opportunities in robotics and controls</b>, with a focus on 
+          safety-critical control for learning-based systems.
         </p>
         <div class="social-links"><a href="mailto:radams4r@ucla.edu">Email</a>
           <a id="cv-link" href="data/Ryu_Adams_CV.pdf">CV</a>
@@ -86,8 +87,9 @@
     <section class="section" id="research">
       <h2>Research</h2>
       <p>
-        I am interested in intelligent robotic perception, navigation, and control, with a focus on safety
-        guarantees under real-world perception and model uncertainty.
+        I am interested in intelligent robotic perception, navigation, and 
+        control, with a focus on safety guarantees under real-world perception 
+        and model uncertainty.
       </p>
 
       <figure class="research-philosophy">
@@ -115,10 +117,17 @@
           <h3>Adaptive Safety in Unknown Disturbance Landscapes</h3>
           <p>UC Berkeley | Hybrid Systems Laboratory | 2026</p>
           <p>
-            Adaptive safety certificate for robotic
-            exploration in environments with unknown disturbances,
-            leveraging information acquired during exploration to
-            improve safety and efficiency.
+            An important consideration in safety-critical control is whether a 
+            system has enough actuation capability to counteract the disturbances 
+            it encounters. But in many real-world systems, these disturbances are 
+            not known <i>a priori</i>. 
+          </p>
+          <p>
+            At Berkeley, I explored how local disturbance measurements and Lipschitz 
+            continuity (a bound on how quickly disturbances vary across space) can 
+            be used to certify surrounding regions of safe operation. By 
+            accumulating these regions during exploration, a robot can operate less 
+            conservatively without relaxing its safety requirements.
           </p>
           <p>
             <i>CoRL 2026 — Science of Physical AI Safety Workshop</i>
@@ -136,9 +145,14 @@
           <h3>TrajectoryNODE: Learning Time-Optimal Control</h3>
           <p>UCLA | VECTR Laboratory | 2025</p>
           <p>
-            Neural ODE feedback control framework
-            for real-time, time-optimal trajectory generation
-            in agile robotic systems.
+            One appeal of learning-based control is the ability to shift 
+            computational effort from online optimization to offline training. 
+            At UCLA, I leveraged Neural ODEs, which are naturally suited to modeling 
+            continuous-time dynamics, to learn time-optimal feedback controllers for 
+            triple-integrator systems. Despite achieving a 94% reduction in inference 
+            time compared to an analytical trajectory generator, I found that the 
+            sensitivity of time-optimal control laws to initial conditions made them 
+            difficult to learn accurately.
           </p>
           <p>
             <i>Presented at the 2026 Koret UC LEADS Research Symposium</i>
@@ -153,7 +167,7 @@
       <h2>Projects</h2>
 
       <article class="project">
-        <div class="project-media" tabindex="0"><img src="images/ripples-frame.png"
+        <div class="project-media" tabindex="0"><img src="images/ripples-thumbnail-big.png"
             alt="Ripples: An Interactive Kalman Filtering Visualizer" loading="lazy"><img
             class="alternate" src="images/ripples-gif.gif" alt="Video of Ripples swimming" loading="lazy">
         </div>
@@ -163,8 +177,8 @@
           <p>
             I wanted to refresh my knowledge on Kalman filters so I built an
             interactive visualizer where a duck uses KF to estimate the position
-            of a fish using noisy bubble measurements. Added parameter tuning and 
-            real-time estimation metrics (RMSE, NEES, NIS).
+            of a fish using noisy bubble measurements. Added parameter tuning 
+            and real-time estimation metrics (RMSE, NEES, NIS).
           </p>
         </div>
       </article>
@@ -178,9 +192,12 @@
           <h3><a href="https://sites.google.com/g.ucla.edu/team10-mae163c-final/home">ChefBot: 3 DoF Stewart Platform</a></h3>
           <p>UCLA | MAE 163C Capstone Project | 2026</p>
           <p>
-            Design and implementation of a rotationally actuated 3 DoF
-            Stewart platform for balancing a ping-pong ball using
-            vision-based feedback control.
+            For my robotics capstone project, my team wanted to build an 
+            automatic meatball-cooking robot. Using the design and control 
+            theory we learned in the year-long robotics class, I designed the 
+            IK of a 3 DoF Stewart Platform, computer vision pipeline to detect 
+            the pose and velocity of a decoy meatball (ping-pong ball), and 
+            tuned a PID controller to balance its position.
           </p>
         </div>
       </article>
@@ -193,8 +210,14 @@
           <h3><span class="papertitle">3D Jump Point Search for geometric waypoint generation</span></h3>
           <p>UCLA | VECTR Laboratory | 2024</p>
           <p>
-            Implementation of <a href="https://zerowidth.com/2013/a-visual-explanation-of-jump-point-search/">3D Jump Point Search</a> into 
-            <a href="https://www.alphaxiv.org/abs/2510.14893">STITCHER</a> framework for geometric waypoint generation.
+            My first project at VECTR, I learned the ins and outs of 
+            <a href="https://www.alphaxiv.org/abs/2510.14893">STITCHER</a> 
+            and implemented 
+            <a href="https://zerowidth.com/2013/a-visual-explanation-of-jump-point-search/">3D Jump Point Search</a>, 
+            a geometric search algorithm that speeds up A* by reducing 
+            the number of redundant paths of equal cost. JPS showed a signicant 
+            speedup in geometric waypoint generation (~6x on average, even 
+            better for longer range trajectories) compared to A*.
           </p>
         </div>
       </article>
@@ -210,7 +233,19 @@
           </h3>
           <p>Oregon State University | RDML Laboratory | 2024</p>
           <p>
-            Implementation of NeRF-based 3D reconstruction using camera-sonar sensor fusion to visualize underwater docking station.
+            At Oregon State I learned that it's very hard for cameras to see in 
+            turbid water common in ocean environments. To get autonomous 
+            underwater vehicles (AUVs) to navigate into a docking station, a 3D 
+            model can come in handy. 
+            I found a suitable neural 3D reconstruction algorithm that 
+            combines camera and sonar sensing modalities 
+            (<a href="https://aoneus.github.io/">AONeuS</a>) and designed a ROS 
+            pipeline to syncronize the data stream we collected at the 
+            O. H. Hinsdale Wave Research Laboratory.
+          </p>
+          <p>
+            In 2026 I revisited the project and built a camera-only NeRF render 
+            of the docking station which you can see here.
           </p>
         </div>
       </article>
@@ -221,7 +256,8 @@
     <section class="section" id="hobbies">
       <h2>Hobbies</h2>
       <p>
-        In my free time, I enjoy running, rock climbing, cafe-hopping, and reading.
+        In my free time, I enjoy long-distance running, rock climbing, and 
+        traveling for food.
       </p>
     </section>
 
